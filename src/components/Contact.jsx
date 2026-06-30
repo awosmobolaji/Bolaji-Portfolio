@@ -33,15 +33,14 @@ function Contact() {
               <div>
                 <h4 className="text-cyan-400 font-semibold">Email</h4>
                 <p className="text-gray-300">
-                  youremail@example.com
+                  awosmobolaji555@gmail.com
                 </p>
               </div>
 
               <div>
                 <h4 className="text-cyan-400 font-semibold">Phone</h4>
                 <p className="text-gray-300">
-                  +234 XXX XXX XXXX
-                </p>
+                  +234 810 933 7983                </p>
               </div>
 
               <div>
@@ -54,24 +53,24 @@ function Contact() {
               <div>
                 <h4 className="text-cyan-400 font-semibold">GitHub</h4>
                 <a
-                  href="https://github.com/yourusername"
+                  href="https://github.com/awosmobolaji"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-300 hover:text-cyan-400"
                 >
-                  github.com/yourusername
+                  github.com/awosmobolaji
                 </a>
               </div>
 
               <div>
                 <h4 className="text-cyan-400 font-semibold">LinkedIn</h4>
                 <a
-                  href="https://linkedin.com/in/yourusername"
+                  href="https://www.linkedin.com/in/awos-mobolaji-35b844263/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-300 hover:text-cyan-400"
                 >
-                  linkedin.com/in/yourusername
+                  linkedin.com/in/awos-mobolaji
                 </a>
               </div>
 
@@ -80,48 +79,7 @@ function Contact() {
           </div>
 
           {/* Contact Form */}
-          <div className="bg-slate-800 rounded-3xl p-10">
-
-            <h3 className="text-3xl font-bold mb-8">
-              Send Me a Message
-            </h3>
-
-            <form className="space-y-6">
-
-              <input
-                type="text"
-                placeholder="Your Name"
-                className="w-full p-4 rounded-xl bg-slate-700 border border-slate-600 outline-none focus:border-cyan-400"
-              />
-
-              <input
-                type="email"
-                placeholder="Your Email"
-                className="w-full p-4 rounded-xl bg-slate-700 border border-slate-600 outline-none focus:border-cyan-400"
-              />
-
-              <input
-                type="text"
-                placeholder="Subject"
-                className="w-full p-4 rounded-xl bg-slate-700 border border-slate-600 outline-none focus:border-cyan-400"
-              />
-
-              <textarea
-                rows="6"
-                placeholder="Your Message"
-                className="w-full p-4 rounded-xl bg-slate-700 border border-slate-600 outline-none focus:border-cyan-400"
-              ></textarea>
-
-              <button
-                type="submit"
-                className="w-full bg-cyan-500 hover:bg-cyan-600 py-4 rounded-xl font-semibold transition"
-              >
-                Send Message
-              </button>
-
-            </form>
-
-          </div>
+          
 
         </div>
 
